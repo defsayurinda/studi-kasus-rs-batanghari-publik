@@ -1,0 +1,1218 @@
+{
+ "status": "usulan desain, 26 Des 2026, belum diperiksa konsultan MEP",
+ "jumlah_unsur": 13890,
+ "panjang_m": {
+  "SA": 2916.0,
+  "EA": 600.5,
+  "SPR": 5445.9,
+  "GM": 947.6,
+  "LIS": 1241.2,
+  "CHWS": 1914.6,
+  "CHWR": 1874.3,
+  "REF": 172.5,
+  "AB": 1427.8,
+  "AK": 1458.5,
+  "PNR": 0,
+  "DA": 0,
+  "HE": 13.3
+ },
+ "clash_mep_mep": 62,
+ "kelompok": [
+  {
+   "kode": "CM-01",
+   "sistem": [
+    "AK",
+    "SA"
+   ],
+   "uraian": "Pipa limbah memotong duct suplai di lapis yang sama",
+   "jumlah": 16,
+   "tumpang_maks_m": 0.114,
+   "contoh": [
+    {
+     "a": "0Nirlf8jzUuRH5glXt_ADa",
+     "b": "0RozdB9PjREAZuGspFXZFa",
+     "nama_a": "AK-LT4-0005",
+     "nama_b": "SA-LT4-0027",
+     "tumpang_m": 0.114,
+     "titik": [
+      39.8,
+      46.1,
+      29.05
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "02SXt9Ca1N0OEMQCn4Kz8f",
+     "b": "3s2SU0UwPQuu1z_OZ8EFN8",
+     "nama_a": "SA-LT4-0062",
+     "nama_b": "AK-LT4-0002",
+     "tumpang_m": 0.114,
+     "titik": [
+      65.9,
+      38.8,
+      29.05
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "0J_FiQ1mjToP2iPQDbH0Nr",
+     "b": "0RlZXHl9nQ4P5QnrN$MFj4",
+     "nama_a": "AK-LT5-0006",
+     "nama_b": "SA-LT5-0027",
+     "tumpang_m": 0.089,
+     "titik": [
+      39.8,
+      46.1,
+      33.25
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "3WGNFJ7WjRgxYMuBgExtV1",
+     "b": "3BXcDqoqnUUffhteGsHurn",
+     "nama_a": "AK-LT5-0032",
+     "nama_b": "SA-LT5-0042",
+     "tumpang_m": 0.089,
+     "titik": [
+      44.2,
+      47.3,
+      33.25
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "2xoEDxGx9LLQkLXYz1PG74",
+     "b": "1MJ5aUJafHS9w5zAvFySOT",
+     "nama_a": "SA-LT5-0069",
+     "nama_b": "AK-LT5-0003",
+     "tumpang_m": 0.089,
+     "titik": [
+      65.9,
+      38.8,
+      33.25
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "25lKNMadjV4wTnZk7Ld$4D",
+     "b": "3oxDPlnMHTFAyouIcRPmU1",
+     "nama_a": "AK-LT5-0023",
+     "nama_b": "SA-LT5-0091",
+     "tumpang_m": 0.089,
+     "titik": [
+      65.0,
+      48.1,
+      33.25
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "2zlICby7fUNQAcZy$Vx4xt",
+     "b": "3Hm$lhSsHLCRLugQMVe7Ex",
+     "nama_a": "AK-LT2-0020",
+     "nama_b": "SA-LT2-0007",
+     "tumpang_m": 0.06,
+     "titik": [
+      61.8,
+      42.5,
+      20.58
+     ],
+     "lantai": "LT2"
+    },
+    {
+     "a": "3wJ481Ox5MPu1d1HNvF0x2",
+     "b": "0y_qCufVXNmO$Y166KyLWC",
+     "nama_a": "AK-LT4-0043",
+     "nama_b": "SA-LT4-0066",
+     "tumpang_m": 0.06,
+     "titik": [
+      67.8,
+      31.7,
+      29.05
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "0iaYh8xfjUQPhnzIcZJCpL",
+     "b": "20_ofAMe5OUOmyfhrb$Wie",
+     "nama_a": "SA-LT4-0090",
+     "nama_b": "AK-LT4-0045",
+     "tumpang_m": 0.06,
+     "titik": [
+      77.1,
+      38.8,
+      29.05
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "3wQhn2n2jSGR99fDeowO_5",
+     "b": "1$Dfl6J0XT0wZIoxRBGH1i",
+     "nama_a": "AK-LT5-0017",
+     "nama_b": "SA-LT5-0087",
+     "tumpang_m": 0.06,
+     "titik": [
+      81.4,
+      43.7,
+      33.25
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "0C5qpNOqLU3Oh8Q5IIQXN6",
+     "b": "3rl1UZo_fRHgPBl2qVER4y",
+     "nama_a": "AK-LT5-0055",
+     "nama_b": "SA-LT5-0014",
+     "tumpang_m": 0.02,
+     "titik": [
+      25.58,
+      34.1,
+      33.25
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "0SqUO43JjKIhLcN4JwgWck",
+     "b": "1iqV5W8xDHafi3hGUDCAQT",
+     "nama_a": "AK-LT4-0057",
+     "nama_b": "SA-LT4-0014",
+     "tumpang_m": 0.02,
+     "titik": [
+      25.58,
+      34.1,
+      29.05
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "0BRoFpnO1GEv7lStsqpY2D",
+     "b": "2idaZ661nPiBlLJMiX4loo",
+     "nama_a": "AK-LT5-0076",
+     "nama_b": "SA-LT5-0017",
+     "tumpang_m": 0.02,
+     "titik": [
+      27.18,
+      36.5,
+      33.25
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "3py1xAtIvOkAbZXOrY_mt8",
+     "b": "2vXmeFfJbJ8wy6iUBaSNOG",
+     "nama_a": "AK-LT4-0080",
+     "nama_b": "SA-LT4-0017",
+     "tumpang_m": 0.02,
+     "titik": [
+      27.18,
+      36.5,
+      29.05
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "3o4sQ7UqzMjgApgo40jm8Y",
+     "b": "2vXmeFfJbJ8wy6iUBaSNOG",
+     "nama_a": "AK-LT4-0110",
+     "nama_b": "SA-LT4-0017",
+     "tumpang_m": 0.009,
+     "titik": [
+      27.18,
+      36.9,
+      29.03
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "0NNaSm3xLP_wy33n77bqSP",
+     "b": "2idaZ661nPiBlLJMiX4loo",
+     "nama_a": "AK-LT5-0110",
+     "nama_b": "SA-LT5-0017",
+     "tumpang_m": 0.009,
+     "titik": [
+      27.18,
+      36.9,
+      33.19
+     ],
+     "lantai": "LT5"
+    }
+   ]
+  },
+  {
+   "kode": "CM-02",
+   "sistem": [
+    "EA",
+    "SA"
+   ],
+   "uraian": "Duct buang memotong duct suplai di lapis yang sama",
+   "jumlah": 6,
+   "tumpang_maks_m": 0.2,
+   "contoh": [
+    {
+     "a": "3yJA6vGsrIg9SO6l5R$SxU",
+     "b": "3q7D3cknvUCfBgRLsWfLW8",
+     "nama_a": "EA-LT4-0001",
+     "nama_b": "SA-LT4-0075",
+     "tumpang_m": 0.2,
+     "titik": [
+      68.6,
+      45.2,
+      29.03
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "0aLNlyTtfSVwrjc7Kr4eZX",
+     "b": "3Ir247vy5HShZXnKFvuNMZ",
+     "nama_a": "EA-LT2-0007",
+     "nama_b": "SA-LT2-0141",
+     "tumpang_m": 0.15,
+     "titik": [
+      28.6,
+      62.8,
+      20.45
+     ],
+     "lantai": "LT2"
+    },
+    {
+     "a": "2x$H7nW_9KNemEgZ72yKgM",
+     "b": "1gKg78jO9INeQlijvU0U3y",
+     "nama_a": "SA-LT2-0087",
+     "nama_b": "EA-LT2-0056",
+     "tumpang_m": 0.15,
+     "titik": [
+      65.0,
+      60.8,
+      20.45
+     ],
+     "lantai": "LT2"
+    },
+    {
+     "a": "0iaYh8xfjUQPhnzIcZJCpL",
+     "b": "3q4vQPqibHBPTCgT5TsB1K",
+     "nama_a": "SA-LT4-0090",
+     "nama_b": "EA-LT4-0002",
+     "tumpang_m": 0.15,
+     "titik": [
+      76.2,
+      38.8,
+      29.03
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "2X7n1PFAnPKvYEBYssT9QS",
+     "b": "2848WhrxTLqwzShVWqSvZL",
+     "nama_a": "SA-LT5-0079",
+     "nama_b": "EA-LT5-0002",
+     "tumpang_m": 0.15,
+     "titik": [
+      76.2,
+      38.8,
+      33.23
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "3jVYWZoADLPxG7mEsJF4Pj",
+     "b": "0jLDO1vUXIIh4ONs0BYKsr",
+     "nama_a": "EA-LT1-0021",
+     "nama_b": "SA-LT1-0135",
+     "tumpang_m": 0.15,
+     "titik": [
+      80.2,
+      46.8,
+      15.92
+     ],
+     "lantai": "LT1"
+    }
+   ]
+  },
+  {
+   "kode": "CM-03",
+   "sistem": [
+    "AK",
+    "CHWS"
+   ],
+   "uraian": "Air limbah bertemu air dingin suplai",
+   "jumlah": 6,
+   "tumpang_maks_m": 0.089,
+   "contoh": [
+    {
+     "a": "3a2hcy_4zIJxxUtIK7q8LJ",
+     "b": "24pitRgKzTBvEf1xqz4dXn",
+     "nama_a": "AK-LT3-0009",
+     "nama_b": "CHWS-LT3-0152",
+     "tumpang_m": 0.089,
+     "titik": [
+      45.4,
+      47.3,
+      24.95
+     ],
+     "lantai": "LT3"
+    },
+    {
+     "a": "0rObZZjsbNlwtasybSnglT",
+     "b": "13DW50xjPHDOYpUIlxqF9s",
+     "nama_a": "CHWS-LT1-0080",
+     "nama_b": "AK-LT1-0248",
+     "tumpang_m": 0.03,
+     "titik": [
+      77.49,
+      46.5,
+      16.59
+     ],
+     "lantai": "LT1"
+    },
+    {
+     "a": "2S7m3DT$9OIQxOvXyt6SVI",
+     "b": "02Kw5LtZjPzgGFsY84KHAi",
+     "nama_a": "CHWS-LT1-0100",
+     "nama_b": "AK-LT1-0251",
+     "tumpang_m": 0.024,
+     "titik": [
+      69.88,
+      33.3,
+      16.59
+     ],
+     "lantai": "LT1"
+    },
+    {
+     "a": "3EMe5V58rIEPv1GyPzNWgD",
+     "b": "0rthdXcdvVE8y8AVzjLyy9",
+     "nama_a": "CHWS-LT1-0042",
+     "nama_b": "AK-LT1-0243",
+     "tumpang_m": 0.017,
+     "titik": [
+      53.88,
+      47.3,
+      16.59
+     ],
+     "lantai": "LT1"
+    },
+    {
+     "a": "0$mTHMSF9GGAhPw4fXGvwM",
+     "b": "2_OisRjNzL4uo2ATkAaoNi",
+     "nama_a": "CHWS-LT5-0048",
+     "nama_b": "AK-LT5-0103",
+     "tumpang_m": 0.017,
+     "titik": [
+      59.08,
+      46.9,
+      33.72
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "0Yzok8R7PR$x45XlvD9wOA",
+     "b": "1FaiTTEGPKTBKi7vkGo4tK",
+     "nama_a": "CHWS-LT4-0047",
+     "nama_b": "AK-LT4-0104",
+     "tumpang_m": 0.017,
+     "titik": [
+      59.08,
+      46.9,
+      29.52
+     ],
+     "lantai": "LT4"
+    }
+   ]
+  },
+  {
+   "kode": "CM-04",
+   "sistem": [
+    "CHWR",
+    "CHWS"
+   ],
+   "uraian": "Air dingin balik bertemu air dingin suplai",
+   "jumlah": 5,
+   "tumpang_maks_m": 0.079,
+   "contoh": [
+    {
+     "a": "2uRuFGYWnQN8BzwlpDVrYV",
+     "b": "3Myuulz1fIJRW4IAKoA9t6",
+     "nama_a": "CHWS-LT3-0153",
+     "nama_b": "CHWR-LT3-0109",
+     "tumpang_m": 0.079,
+     "titik": [
+      42.93,
+      44.8,
+      25.0
+     ],
+     "lantai": "LT3"
+    },
+    {
+     "a": "3GnbL$LQPRwArIWScGMAW_",
+     "b": "070TFvUCPJuxy$56ngYH7Q",
+     "nama_a": "CHWR-LT2-0182",
+     "nama_b": "CHWS-LT2-0238",
+     "tumpang_m": 0.015,
+     "titik": [
+      42.27,
+      44.81,
+      20.95
+     ],
+     "lantai": "LT2"
+    },
+    {
+     "a": "06BUyG7EfQGhVXwrwHjO4z",
+     "b": "2RuyToZMjNMwd0PpgfIVOC",
+     "nama_a": "CHWR-LT3-0001",
+     "nama_b": "CHWS-LT3-0143",
+     "tumpang_m": 0.014,
+     "titik": [
+      42.17,
+      44.73,
+      25.23
+     ],
+     "lantai": "LT3"
+    },
+    {
+     "a": "1jRGzPp6DSMgLX$vwdkn9v",
+     "b": "2RuyToZMjNMwd0PpgfIVOC",
+     "nama_a": "CHWR-LT3-0111",
+     "nama_b": "CHWS-LT3-0143",
+     "tumpang_m": 0.014,
+     "titik": [
+      42.27,
+      44.83,
+      25.23
+     ],
+     "lantai": "LT3"
+    },
+    {
+     "a": "2VhgsY$pDT6fIbful5dEjW",
+     "b": "3$zxJ2vaLVyRmQvRtwlepq",
+     "nama_a": "CHWS-LT2-0002",
+     "nama_b": "CHWR-LT2-0181",
+     "tumpang_m": 0.014,
+     "titik": [
+      42.93,
+      44.77,
+      21.11
+     ],
+     "lantai": "LT2"
+    }
+   ]
+  },
+  {
+   "kode": "CM-05",
+   "sistem": [
+    "AK",
+    "EA"
+   ],
+   "uraian": "Air limbah bertemu udara buang",
+   "jumlah": 5,
+   "tumpang_maks_m": 0.114,
+   "contoh": [
+    {
+     "a": "3RdaJdF5nHavpZOgCArbom",
+     "b": "0KAsRsODTHA83sluQAWUgt",
+     "nama_a": "EA-LT5-0001",
+     "nama_b": "AK-LT5-0002",
+     "tumpang_m": 0.114,
+     "titik": [
+      65.9,
+      45.2,
+      33.25
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "1RYEUemazTtfddf1P4pGjK",
+     "b": "2OMXCZ14zQEwo8PNlSDfjO",
+     "nama_a": "EA-LT3-0014",
+     "nama_b": "AK-LT3-0036",
+     "tumpang_m": 0.06,
+     "titik": [
+      69.9,
+      31.56,
+      24.95
+     ],
+     "lantai": "LT3"
+    },
+    {
+     "a": "1RYEUemazTtfddf1P4pGjK",
+     "b": "1BzmB6oiPUu9cn8RMSIj6k",
+     "nama_a": "EA-LT3-0014",
+     "nama_b": "AK-LT3-0089",
+     "tumpang_m": 0.06,
+     "titik": [
+      69.9,
+      31.7,
+      24.99
+     ],
+     "lantai": "LT3"
+    },
+    {
+     "a": "2GvT1LYQHJdvAXBBaW1Nxf",
+     "b": "0KAsRsODTHA83sluQAWUgt",
+     "nama_a": "EA-LT5-0013",
+     "nama_b": "AK-LT5-0002",
+     "tumpang_m": 0.057,
+     "titik": [
+      65.87,
+      45.2,
+      33.25
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "1cJTFltoHGd8FzSNtQ0942",
+     "b": "27guHc51DP2PEAvRpXylI5",
+     "nama_a": "EA-LT2-0126",
+     "nama_b": "AK-LT2-0001",
+     "tumpang_m": 0.057,
+     "titik": [
+      65.87,
+      45.2,
+      20.58
+     ],
+     "lantai": "LT2"
+    }
+   ]
+  },
+  {
+   "kode": "CM-06",
+   "sistem": [
+    "AK",
+    "SPR"
+   ],
+   "uraian": "Air limbah bertemu sprinkler dan hidran",
+   "jumlah": 4,
+   "tumpang_maks_m": 0.04,
+   "contoh": [
+    {
+     "a": "1_KdKQrrnPSvK5s7c6n7Uh",
+     "b": "1dRkYV$hPG$gf1RD1M82T6",
+     "nama_a": "SPR-LT4-0117",
+     "nama_b": "AK-LT4-0105",
+     "tumpang_m": 0.04,
+     "titik": [
+      66.7,
+      33.31,
+      29.28
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "1LqSNAiYDIrhsAImBoQ5kZ",
+     "b": "1fOvr5i2fUcxz1JCoZ3hl7",
+     "nama_a": "SPR-LT1-0231",
+     "nama_b": "AK-LT1-0260",
+     "tumpang_m": 0.031,
+     "titik": [
+      33.9,
+      49.71,
+      16.27
+     ],
+     "lantai": "LT1"
+    },
+    {
+     "a": "34pWPZsRXKjf7ydUeDDNXB",
+     "b": "3$oHkNYEHPROR0VZ11E_r9",
+     "nama_a": "SPR-LT5-0070",
+     "nama_b": "AK-LT5-0092",
+     "tumpang_m": 0.027,
+     "titik": [
+      33.5,
+      31.72,
+      33.48
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "3ZnUMM$wHMseI5yKdRYBJt",
+     "b": "1LfBrCR6zTt8799rKRFZam",
+     "nama_a": "SPR-LT4-0071",
+     "nama_b": "AK-LT4-0093",
+     "tumpang_m": 0.027,
+     "titik": [
+      33.5,
+      31.72,
+      29.28
+     ],
+     "lantai": "LT4"
+    }
+   ]
+  },
+  {
+   "kode": "CM-07",
+   "sistem": [
+    "AK",
+    "LIS"
+   ],
+   "uraian": "Air limbah bertemu listrik daya",
+   "jumlah": 3,
+   "tumpang_maks_m": 0.05,
+   "contoh": [
+    {
+     "a": "0OkXGRc6rLaB25q6EaBkAq",
+     "b": "3s2SU0UwPQuu1z_OZ8EFN8",
+     "nama_a": "LIS-LT4-0041",
+     "nama_b": "AK-LT4-0002",
+     "tumpang_m": 0.05,
+     "titik": [
+      65.87,
+      40.8,
+      29.05
+     ],
+     "lantai": "LT4"
+    },
+    {
+     "a": "3td$RsiJ5UiweNTUddFrkT",
+     "b": "3PH3YxzlTJsBi4ljA2dGxi",
+     "nama_a": "LIS-LT5-0017",
+     "nama_b": "AK-LT5-0106",
+     "tumpang_m": 0.05,
+     "titik": [
+      75.1,
+      45.3,
+      33.81
+     ],
+     "lantai": "LT5"
+    },
+    {
+     "a": "2sjtE6dPDTKRUP2m2GCu1i",
+     "b": "1MJ5aUJafHS9w5zAvFySOT",
+     "nama_a": "LIS-LT5-0040",
+     "nama_b": "AK-LT5-0003",
+     "tumpang_m": 0.044,
+     "titik": [
+      65.88,
+      40.8,
+      33.25
+     ],
+     "lantai": "LT5"
+    }
+   ]
+  },
+  {
+   "kode": "CM-08",
+   "sistem": [
+    "AK",
+    "CHWR"
+   ],
+   "uraian": "Air limbah bertemu air dingin balik",
+   "jumlah": 2,
+   "tumpang_maks_m": 0.045,
+   "contoh": [
+    {
+     "a": "3PoP1I26LTNfbd74WElwzW",
+     "b": "0Pnj9es0jGZ97dY13t0Me1",
+     "nama_a": "CHWR-LT1-0015",
+     "nama_b": "AK-LT1-0258",
+     "tumpang_m": 0.045,
+     "titik": [
+      30.7,
+      46.09,
+      16.41
+     ],
+     "lantai": "LT1"
+    },
+    {
+     "a": "21qITceNDMuRlM8qQ4SpXR",
+     "b": "3AT4EUOr1HURQHiz8sVD1i",
+     "nama_a": "CHWR-LT1-0053",
+     "nama_b": "AK-LT1-0262",
+     "tumpang_m": 0.017,
+     "titik": [
+      18.3,
+      34.48,
+      16.41
+     ],
+     "lantai": "LT1"
+    }
+   ]
+  },
+  {
+   "kode": "CM-09",
+   "sistem": [
+    "PNR",
+    "SA"
+   ],
+   "uraian": "Penerangan bertemu udara suplai",
+   "jumlah": 2,
+   "tumpang_maks_m": 0.07,
+   "contoh": [
+    {
+     "a": "2Q0rRz6S5HBgt1_rqOrTla",
+     "b": "2Wxqka23zRUQvfmWue_A1a",
+     "nama_a": "SA-LT1-0227",
+     "nama_b": "PNR-LT1-0303",
+     "tumpang_m": 0.07,
+     "titik": [
+      57.95,
+      53.75,
+      15.86
+     ],
+     "lantai": "LT1"
+    },
+    {
+     "a": "1GrWxqba5U1PWmAHekYI0Z",
+     "b": "2Wxqka23zRUQvfmWue_A1a",
+     "nama_a": "SA-LT1-0046",
+     "nama_b": "PNR-LT1-0303",
+     "tumpang_m": 0.05,
+     "titik": [
+      58.2,
+      53.72,
+      15.86
+     ],
+     "lantai": "LT1"
+    }
+   ]
+  },
+  {
+   "kode": "CM-10",
+   "sistem": [
+    "LIS",
+    "SPR"
+   ],
+   "uraian": "Listrik daya bertemu sprinkler dan hidran",
+   "jumlah": 2,
+   "tumpang_maks_m": 0.114,
+   "contoh": [
+    {
+     "a": "0kVJzyKHzIkQXGf_ItW_b4",
+     "b": "1POgEYIFXOuucxdrLespSf",
+     "nama_a": "LIS-LT1-0095",
+     "nama_b": "SPR-LT1-0951",
+     "tumpang_m": 0.114,
+     "titik": [
+      83.4,
+      76.49,
+      11.35
+     ],
+     "lantai": "LT1"
+    },
+    {
+     "a": "2wXXZgaUzNtvghXpKIDdGV",
+     "b": "1ZlRs1ZejTJQM4vqoG_T0T",
+     "nama_a": "LIS-LT6-0042",
+     "nama_b": "SPR-LT6-0112",
+     "tumpang_m": 0.05,
+     "titik": [
+      67.0,
+      34.4,
+      37.68
+     ],
+     "lantai": "LT6"
+    }
+   ]
+  },
+  {
+   "kode": "CM-11",
+   "sistem": [
+    "AB",
+    "CHWR"
+   ],
+   "uraian": "Air bersih bertemu air dingin balik",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.011,
+   "contoh": [
+    {
+     "a": "1CkEBtY2LSxfRSmhxaa3c9",
+     "b": "2tX6UwBcnIHhGr1DXtogCm",
+     "nama_a": "AB-LT1-0001",
+     "nama_b": "CHWR-LT1-0229",
+     "tumpang_m": 0.011,
+     "titik": [
+      28.92,
+      59.27,
+      16.19
+     ],
+     "lantai": "LT1"
+    }
+   ]
+  },
+  {
+   "kode": "CM-12",
+   "sistem": [
+    "AB",
+    "CHWS"
+   ],
+   "uraian": "Air bersih bertemu air dingin suplai",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.011,
+   "contoh": [
+    {
+     "a": "1lpndPhUDLI8MHFyn7EmfA",
+     "b": "2QIgkZmd5Hd8DPr4eWX615",
+     "nama_a": "AB-LT2-0014",
+     "nama_b": "CHWS-LT2-0145",
+     "tumpang_m": 0.011,
+     "titik": [
+      39.47,
+      45.12,
+      20.74
+     ],
+     "lantai": "LT2"
+    }
+   ]
+  },
+  {
+   "kode": "CM-13",
+   "sistem": [
+    "CHWS",
+    "SPR"
+   ],
+   "uraian": "Air dingin suplai bertemu sprinkler dan hidran",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.024,
+   "contoh": [
+    {
+     "a": "1kRfayV9zQKgnfb8foZHm5",
+     "b": "24pitRgKzTBvEf1xqz4dXn",
+     "nama_a": "SPR-LT3-0025",
+     "nama_b": "CHWS-LT3-0152",
+     "tumpang_m": 0.024,
+     "titik": [
+      45.4,
+      49.72,
+      25.1
+     ],
+     "lantai": "LT3"
+    }
+   ]
+  },
+  {
+   "kode": "CM-14",
+   "sistem": [
+    "CHWR",
+    "LIS"
+   ],
+   "uraian": "Air dingin balik bertemu listrik daya",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.012,
+   "contoh": [
+    {
+     "a": "3Is0RZVs1VchkON$M5jcxa",
+     "b": "11D5JjP19TIhmuMNeuV_0Y",
+     "nama_a": "CHWR-LT1-0003",
+     "nama_b": "LIS-LT1-0090",
+     "tumpang_m": 0.012,
+     "titik": [
+      45.0,
+      44.82,
+      16.41
+     ],
+     "lantai": "LT1"
+    }
+   ]
+  },
+  {
+   "kode": "CM-15",
+   "sistem": [
+    "CHWS",
+    "EA"
+   ],
+   "uraian": "Air dingin suplai bertemu udara buang",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.007,
+   "contoh": [
+    {
+     "a": "0eJRrjVrfSo9LmdCfaXg_Z",
+     "b": "3gAmJP$2fI68gku2EbKd66",
+     "nama_a": "CHWS-LT1-0002",
+     "nama_b": "EA-LT1-0107",
+     "tumpang_m": 0.007,
+     "titik": [
+      42.3,
+      46.0,
+      16.59
+     ],
+     "lantai": "LT1"
+    }
+   ]
+  },
+  {
+   "kode": "CM-16",
+   "sistem": [
+    "CHWS",
+    "LIS"
+   ],
+   "uraian": "Air dingin suplai bertemu listrik daya",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.012,
+   "contoh": [
+    {
+     "a": "16nVAJE$LO0R7_gN3igV5A",
+     "b": "11D5JjP19TIhmuMNeuV_0Y",
+     "nama_a": "CHWS-LT1-0003",
+     "nama_b": "LIS-LT1-0090",
+     "tumpang_m": 0.012,
+     "titik": [
+      45.0,
+      44.78,
+      16.59
+     ],
+     "lantai": "LT1"
+    }
+   ]
+  },
+  {
+   "kode": "CM-17",
+   "sistem": [
+    "CHWR",
+    "SA"
+   ],
+   "uraian": "Air dingin balik bertemu udara suplai",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.01,
+   "contoh": [
+    {
+     "a": "3qLVtujwnN1P7I0myNJXkr",
+     "b": "3X5xpqZHDNmvL2lN1_2jN9",
+     "nama_a": "CHWR-LT3-0117",
+     "nama_b": "SA-LT3-0004",
+     "tumpang_m": 0.01,
+     "titik": [
+      46.0,
+      53.0,
+      22.97
+     ],
+     "lantai": "LT3"
+    }
+   ]
+  },
+  {
+   "kode": "CM-18",
+   "sistem": [
+    "EA",
+    "GM"
+   ],
+   "uraian": "Udara buang bertemu gas medik oksigen",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.017,
+   "contoh": [
+    {
+     "a": "1ccZ6iNCTNIOujmU1It1Pw",
+     "b": "3FQkloYAjK9eGT7N1BPFhs",
+     "nama_a": "EA-LT3-0001",
+     "nama_b": "GM-LT3-0001",
+     "tumpang_m": 0.017,
+     "titik": [
+      64.72,
+      44.41,
+      24.9
+     ],
+     "lantai": "LT3"
+    }
+   ]
+  },
+  {
+   "kode": "CM-19",
+   "sistem": [
+    "AB",
+    "EA"
+   ],
+   "uraian": "Air bersih bertemu udara buang",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.027,
+   "contoh": [
+    {
+     "a": "087kOJrZ1U$uTguMKks42B",
+     "b": "3ZyiY46THNOBAGiGMTOHoK",
+     "nama_a": "EA-LT3-0016",
+     "nama_b": "AB-LT3-0036",
+     "tumpang_m": 0.027,
+     "titik": [
+      71.3,
+      30.3,
+      24.9
+     ],
+     "lantai": "LT3"
+    }
+   ]
+  },
+  {
+   "kode": "CM-20",
+   "sistem": [
+    "AK",
+    "GM"
+   ],
+   "uraian": "Air limbah bertemu gas medik oksigen",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.024,
+   "contoh": [
+    {
+     "a": "3dxR099NTTUPGk7Xc7jlzR",
+     "b": "0o$PtJWl1QWwZQYxNr2n$7",
+     "nama_a": "AK-LT1-0247",
+     "nama_b": "GM-LT1-0002",
+     "tumpang_m": 0.024,
+     "titik": [
+      79.92,
+      46.5,
+      16.14
+     ],
+     "lantai": "LT1"
+    }
+   ]
+  },
+  {
+   "kode": "CM-21",
+   "sistem": [
+    "HE",
+    "SA"
+   ],
+   "uraian": "Pipa quench MRI bertemu udara suplai",
+   "jumlah": 1,
+   "tumpang_maks_m": 0.2,
+   "contoh": [
+    {
+     "a": "3VbTunjFTMjxI9ngWoOT2Q",
+     "b": "1WLISW0djVJA$sHLHaX4pY",
+     "nama_a": "HE-LT1-0003",
+     "nama_b": "SA-LT1-0129",
+     "tumpang_m": 0.2,
+     "titik": [
+      81.4,
+      54.8,
+      16.0
+     ],
+     "lantai": "LT1"
+    }
+   ]
+  }
+ ],
+ "clash_mep_str": [
+  {
+   "a": "0npNRZtAXU9A5diSelPx3Q",
+   "b_id": "02TAdgtdT10h9jzfuWc$pW",
+   "b_tipe": "BL-450x800-fc30",
+   "tumpang_m": 0.033,
+   "titik": [
+    69.67,
+    68.33,
+    21.11
+   ],
+   "lantai": "LT2",
+   "nama_a": "CHWS-LT2-0054"
+  },
+  {
+   "a": "0DOSLrltXGahByzFMmOkgU",
+   "b_id": "2caXt$VE1FyuMyMT67_XPk",
+   "b_tipe": "KL-750x750-fc35",
+   "tumpang_m": 0.275,
+   "titik": [
+    61.0,
+    51.0,
+    20.45
+   ],
+   "lantai": "LT2",
+   "nama_a": "SA-LT2-0016"
+  },
+  {
+   "a": "2NSqoGJQ9RFeKARLUYipr1",
+   "b_id": "0bNqA3xSb6s8l075qOutKw",
+   "b_tipe": "KL-650x650-fc35",
+   "tumpang_m": 0.048,
+   "titik": [
+    20.43,
+    35.2,
+    26.6
+   ],
+   "lantai": "LT4",
+   "nama_a": "REF-LT4-0014"
+  }
+ ],
+ "tembus_dinding": 1989,
+ "tembus_pelat_luar_shaft": 144,
+ "tembus_pondasi": 3,
+ "beban_dingin_kW": 3633,
+ "kapasitas_chiller_kW": 4923,
+ "sisa_plafon_mm": {
+  "LT1": 66,
+  "LT2": 101,
+  "LT3": 128,
+  "LT4": 80,
+  "LT5": 80,
+  "LT6": 80
+ },
+ "kecepatan_maks_m_s": {
+  "SA": 7.0,
+  "EA": 6.97
+ },
+ "sistem": {
+  "SA": {
+   "nama": "Udara suplai",
+   "rab": "VI/M-AC",
+   "unsur": 2150,
+   "panjang_m": 2916.0
+  },
+  "EA": {
+   "nama": "Udara buang",
+   "rab": "VI/M-AC",
+   "unsur": 374,
+   "panjang_m": 600.5
+  },
+  "CHWS": {
+   "nama": "Air dingin suplai",
+   "rab": "VI/M-AC",
+   "unsur": 1318,
+   "panjang_m": 1914.6
+  },
+  "CHWR": {
+   "nama": "Air dingin balik",
+   "rab": "VI/M-AC",
+   "unsur": 1031,
+   "panjang_m": 1874.3
+  },
+  "REF": {
+   "nama": "Refrigeran VRF",
+   "rab": "VI/M-AC",
+   "unsur": 98,
+   "panjang_m": 172.5
+  },
+  "AB": {
+   "nama": "Air bersih",
+   "rab": "VI/M-UD",
+   "unsur": 667,
+   "panjang_m": 1427.8
+  },
+  "AK": {
+   "nama": "Air limbah",
+   "rab": "VI/M-UD",
+   "unsur": 796,
+   "panjang_m": 1458.5
+  },
+  "SPR": {
+   "nama": "Sprinkler dan hidran",
+   "rab": "VI/M-KEBAKARAN",
+   "unsur": 3930,
+   "panjang_m": 5445.9
+  },
+  "LIS": {
+   "nama": "Listrik daya",
+   "rab": "VI/M-LISTRIK",
+   "unsur": 364,
+   "panjang_m": 1241.2
+  },
+  "PNR": {
+   "nama": "Penerangan",
+   "rab": "VI/M-UD",
+   "unsur": 2066,
+   "panjang_m": 0
+  },
+  "GM": {
+   "nama": "Gas medik oksigen",
+   "rab": "VI/M-GASMEDIS",
+   "unsur": 595,
+   "panjang_m": 947.6
+  },
+  "DA": {
+   "nama": "Deteksi kebakaran",
+   "rab": "VI/M-KEBAKARAN",
+   "unsur": 495,
+   "panjang_m": 0
+  },
+  "HE": {
+   "nama": "Pipa quench MRI",
+   "rab": "VI/M-GASMEDIS",
+   "unsur": 6,
+   "panjang_m": 13.3
+  }
+ }
+}
